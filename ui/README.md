@@ -27,3 +27,30 @@ Para poner en marcha el proyecto tenemos que seguir los siguientes pasos:
 ## Proyecto
 
 Los detalles del proyecto se pueden consultar en su [documentación oficial](https://taller-threepoints-docs.netlify.app).
+
+
+## Tests
+
+Este proyecto incluye tests unitarios para los siguientes hooks y contextos:
+
+- **ProjectContext**: Verifica el estado inicial, la adición y eliminación de proyectos usando el contexto global.
+- **useFetchData**: Prueba el estado inicial, la carga exitosa, el manejo de errores y la recarga de datos.
+
+Todos los tests han pasado correctamente usando Jest y React Testing Library.
+
+### ¿Cómo ejecutar los tests?
+
+1. Instala las dependencias si no lo has hecho:
+	```bash
+	npm install
+	```
+2. Ejecuta los tests con:
+	```bash
+	npx jest
+	```
+	También puedes usar:
+	```bash
+	npm test
+	```
+
+Si los tests pasan, verás un resumen indicando que todas las pruebas han sido exitosas.
