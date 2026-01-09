@@ -1,6 +1,6 @@
-import { renderHook, act } from '@testing-library/react';
-import useFetchData from '../useFetchData';
-
+// Tests para el hook useFetchData
+// Archivo a testear: ui/src/hooks/useFetchData.ts
+// Archivo de tests: ui/src/hooks/__tests__/useFetchData.test.tsx
 
 // Tests para el hook useFetchData
 // Archivo a testear: ui/src/hooks/useFetchData.ts
